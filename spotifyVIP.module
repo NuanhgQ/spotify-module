@@ -1,5 +1,5 @@
 #!name=Spotify Premium
-#!desc=Remove Spotify ads and unlock client-side premium features (self-hosted). Re-login recommended; Very High audio quality is not supported.
+#!desc=Remove Spotify ads and unlock client-side premium features. Re-login recommended; Very High audio quality is not supported.
 #!icon=https://raw.githubusercontent.com/NuanhgQ/spotify-module/main/assets/spotify.png
 #!homepage=https://github.com/NuanhgQ/spotify-module
 #!author=devchristian1337
